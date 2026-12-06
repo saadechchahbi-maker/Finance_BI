@@ -1,0 +1,26 @@
+
+# Environnement virtuel Python
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Journaux execution
+logs/
+*.log
+
+# Donnees generees automatiquement
+data/*.csv
+
+# Informations confidentielles
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Fichiers temporaires
+*.tmp
+~$*
